@@ -1,0 +1,4 @@
+SELECT * FROM public.chat_message
+ORDER BY id ASC 
+
+delete from chat_message;
